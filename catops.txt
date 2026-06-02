@@ -1,0 +1,10 @@
+CatOps Project Plan 
+
+Agents job is to keep the kitties happy:
+feed(cat)
+sleep(cat)
+play(cat)
+scratch_post(cat)
+clean_mess(cat)
+check_status(cat)
+* Each cat reacts differently, so the agent has to adapt.
